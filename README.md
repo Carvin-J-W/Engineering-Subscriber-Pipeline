@@ -1,4 +1,4 @@
-# Data Engineered Subscriber Pipeline
+# Data Engineering Subscriber Pipeline
 
 This repository is one of my portfolio projects from Codecademy. This project is a Data Engineering pipeline that transforms data for a fictional subscription company. 
 
@@ -33,13 +33,13 @@ pip install pandas
 
 ### Main Set-Up:
 
-To run the code you will need a meta directory that does not need a specific name but needs to house dev, production, and run_pipeline.sh. Inside of dev make sure you have downloaded: cademycode.db, cademycode-updated.db, Initial-Transforming.py (or Jupyter version), inspect-database.py, test-database.py, and update-database.py. The production directory should be made but empty (only after a successful pipeline run will a database appear). Please look at the github directory set up as it mimics what it should look like in your computer. The logs will create themselves once the code is run. 
+To run the code you will need a 'meta' directory with a name of your choice, but needs to house a dev directory, production directory, and the run_pipeline.sh script. Inside of the dev directory make sure you have downloaded: cademycode.db, cademycode-updated.db, Initial-Transforming.py (or Jupyter version), inspect-database.py, test-database.py, and update-database.py. The production directory should be made but empty (only after a successful pipeline run will a database appear). Please look at the github directory tree above and set up as it is if you need extra guidance. The logs will create themselves once the code is run. 
 
-In order run in Git Bash, with your working directory at the 'meta' directory:
+In order to successfully run the project, in order, run in Git Bash, with your working directory at you named your 'meta' directory:
 1. Initial-Transforming.py (After a successful run check for cleaned-cademycode-GitHub.db in the dev directory)
 2. Then in Git Bash run "bash run_pipeline.sh" 
 
-If successful your systems output in Git Bash will tell you (at the end):
+If successful your output in Git Bash will show (at the end):
 "New data detected. Deploying database...
 Production database updated.
 Pipeline completed successfully."
